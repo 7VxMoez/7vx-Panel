@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7vx Panel · A control panel for GameLoop and PUBG MOBILE</title>
+<meta name="description" content="7vx Panel is a free Windows app for GameLoop 7 and PUBG MOBILE: open the game without GameLoop's window, set graphics and engine, keep your own key profiles and undo every tweak.">
+<meta name="theme-color" content="#09090A">
+<meta property="og:title" content="7vx Panel · A control panel for GameLoop and PUBG MOBILE">
+<meta property="og:description" content="Free Windows app for GameLoop 7. Try the live demo in your browser.">
+<meta property="og:image" content="https://7vxmoez.github.io/7vx-Panel/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://7vxmoez.github.io/7vx-Panel/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="7vx Panel home">
+      <img class="wordmark" src="assets/wordmark.webp" alt="7vx" width="77" height="32">
+      <span class="word">PANEL</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#demo">Live demo</a>
+      <a href="#features">Features</a>
+      <a href="#loading">Loading screen</a>
+      <a href="#faq">FAQ</a>
+      <a href="#community">Community</a>
+    </nav>
+    <div class="top-right">
+      <a class="icon-link" href="https://discord.gg/5W94sffEj" target="_blank" rel="noopener" aria-label="Discord" data-ico="discord"></a>
+      <a class="icon-link" href="https://www.youtube.com/@TDMxRUSH" target="_blank" rel="noopener" aria-label="YouTube" data-ico="youtube"></a>
+      <a class="icon-link" href="https://www.tiktok.com/@7vxfps" target="_blank" rel="noopener" aria-label="TikTok" data-ico="tiktok"></a>
+      <a class="btn btn-primary btn-sm" href="https://github.com/7VxMoez/7vx-Panel/raw/main/7vxPanel.exe"><span data-ico="download"></span>Download</a>
+      <button class="menu-btn" type="button" aria-label="Open the menu" aria-expanded="false" data-ico="menu"></button>
+    </div>
+  </div>
+  <div class="mobile-menu" hidden>
+    <a href="#demo">Live demo</a>
+    <a href="#features">Features</a>
+    <a href="#loading">Loading screen</a>
+    <a href="#faq">FAQ</a>
+    <a href="#community">Community</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="eyebrow">GameLoop 7 and PUBG MOBILE</p>
+      <h1>Press PUBG <br><span>and only the game opens</span></h1>
+      <p class="lead"><b>7vx Panel</b> is a free Windows app that runs GameLoop for you: it opens the game without GameLoop's store window, sets graphics, engine and keys in one place, and keeps a way back. The app is right below. Click around.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-lg" href="https://github.com/7VxMoez/7vx-Panel/raw/main/7vxPanel.exe"><span data-ico="download"></span>Download free</a>
+        <a class="btn btn-lg" href="#demo"><span data-ico="pointer"></span>Try the app here</a>
+      </div>
+      <ul class="chips" aria-label="At a glance">
+        <li><i class="dot good"></i>Version <b>0.1.0</b></li>
+        <li><span data-ico="monitor"></span>Windows 10 and 11</li>
+        <li><span data-ico="shield"></span>Free, no key</li>
+        <li><span data-ico="box"></span>One EXE, no installer</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="demo-sec" id="demo" aria-label="Live demo">
+    <div class="wrap-wide">
+      <div class="demo-head">
+        <p><span data-ico="spark"></span>Pictures of the real app that you can click through. Nothing here touches your PC.</p>
+        <button class="btn btn-sm" type="button" id="fs-btn"><span data-ico="expand"></span>Full screen</button>
+      </div>
+      <div class="demo-frame" id="demo-frame">
+        <div class="win" id="win" role="application" aria-label="7vx Panel demo"></div>
+      </div>
+      <p class="demo-tip">Start with PUBG MOBILE to see the loading screen, then use the toolbar, the settings list and the Display tabs.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="features">
+    <div class="wrap">
+      <p class="eyebrow">What you get</p>
+      <h2>One panel for <br>the whole emulator</h2>
+      <p class="sec-lead">Click any card to open that screen in the demo above.</p>
+      <div class="grid" id="feature-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec sec-tight">
+    <div class="wrap">
+      <div class="trust">
+        <div class="trust-item"><span class="ti" data-ico="undo"></span><div><h3>A way back</h3><p>Windows and Android tweaks remember the old value first, so you can undo them.</p></div></div>
+        <div class="trust-item"><span class="ti" data-ico="shield"></span><div><h3>Closes GameLoop safely</h3><p>Close it from the panel and PUBG gets to save before anything is ended.</p></div></div>
+        <div class="trust-item"><span class="ti" data-ico="eye_off"></span><div><h3>Nothing uploaded</h3><p>No account and no telemetry. The app talks to Windows and GameLoop on your PC.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="loading">
+    <div class="wrap">
+      <p class="eyebrow">While PUBG starts</p>
+      <h2>Your keys, on screen <br>until the game is up</h2>
+      <p class="sec-lead">The 7Vx loading screen covers the start, shows the default keys and live progress, and closes itself when PUBG's screen appears.</p>
+      <img class="shot" src="assets/pages/loading.webp" alt="7vx loading screen with a keyboard, a mouse and the PUBG key list" width="2508" height="1412" loading="lazy">
+    </div>
+  </section>
+
+  <section class="sec" id="download">
+    <div class="wrap">
+      <div class="dl">
+        <div class="dl-copy">
+          <p class="eyebrow">Free download</p>
+          <h2>Ready when you are</h2>
+          <p>One 48 MB EXE. It asks for administrator when it opens, because GameLoop's emulator needs it.</p>
+          <ul class="req">
+            <li><span data-ico="check"></span>Windows 10 or 11, 64-bit</li>
+            <li><span data-ico="check"></span>GameLoop 7 installed</li>
+            <li><span data-ico="check"></span>PUBG MOBILE installed in GameLoop for the game screens</li>
+          </ul>
+          <div class="cta-row left">
+            <a class="btn btn-primary btn-lg" href="https://github.com/7VxMoez/7vx-Panel/raw/main/7vxPanel.exe"><span data-ico="download"></span>Download 7vxPanel.exe</a>
+          </div>
+          <p class="fine">Windows SmartScreen may warn about a new, unsigned app. Choose <b>More info → Run anyway</b> only if you downloaded it from this page.</p>
+        </div>
+        <div class="dl-art">
+          <img src="assets/poster.webp" alt="7Vx Gaming Control Center, by 7VX MOEZ" width="640" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap narrow">
+      <p class="eyebrow">Questions</p>
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary>Is this a hack or a cheat?</summary><p>No. It changes settings: GameLoop's, Windows' and PUBG's own graphics and layout files. It does not read or write the game's memory. The FPS overlay and the key names are separate windows drawn on top.</p></details>
+        <details><summary>Can I get banned?</summary><p>No tool can promise account safety. You are responsible for following the game's rules. One option, DirectX 12, swaps a graphics file in GameLoop's folder, and anti-cheat can ban for that. The app warns you before it does it.</p></details>
+        <details><summary>Why does it ask for administrator?</summary><p>GameLoop's emulator runs as administrator. With that permission the panel can start it directly, which is what keeps GameLoop's store window away.</p></details>
+        <details><summary>Why is DirectX greyed out?</summary><p>It needs two extra files that are not part of the single EXE download. Vulkan and OpenGL work without them.</p></details>
+        <details><summary>Will it raise my FPS?</summary><p>It sets PUBG's frame rate target and tunes GameLoop and Windows. The frames you really get still depend on your PC, graphics card and the game.</p></details>
+        <details><summary>Is it finished?</summary><p>It is version 0.1.0, an early one. Window size and key profiles have had less testing than the rest. Tell us on Discord if something is off.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="community">
+    <div class="wrap">
+      <p class="eyebrow">7vx community</p>
+      <h2>Join the squad</h2>
+      <p class="sec-lead">Settings, clips, updates and help. Follow 7Vx MOEZ.</p>
+      <div class="social">
+        <a class="soc soc-discord" href="https://discord.gg/5W94sffEj" target="_blank" rel="noopener">
+          <img src="assets/social/icons8-discord.gif" alt="" width="56" height="56" loading="lazy">
+          <span class="soc-name">Discord</span>
+          <span class="soc-sub">Join the community</span>
+          <span class="soc-url">discord.gg/5W94sffEj</span>
+          <span class="btn btn-block"><span data-ico="external"></span>Open link</span>
+        </a>
+        <a class="soc soc-youtube" href="https://www.youtube.com/@TDMxRUSH" target="_blank" rel="noopener">
+          <img src="assets/social/icons8-youtube.gif" alt="" width="56" height="56" loading="lazy">
+          <span class="soc-name">YouTube</span>
+          <span class="soc-sub">@TDMxRUSH</span>
+          <span class="soc-url">youtube.com/@TDMxRUSH</span>
+          <span class="btn btn-block"><span data-ico="external"></span>Open link</span>
+        </a>
+        <a class="soc soc-tiktok" href="https://www.tiktok.com/@7vxfps" target="_blank" rel="noopener">
+          <img src="assets/social/icons8-tiktok.gif" alt="" width="56" height="56" loading="lazy">
+          <span class="soc-name">TikTok</span>
+          <span class="soc-sub">@7vxfps</span>
+          <span class="soc-url">tiktok.com/@7vxfps</span>
+          <span class="btn btn-block"><span data-ico="external"></span>Open link</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="#top"><img class="wordmark" src="assets/wordmark.webp" alt="7vx" width="77" height="32"><span class="word">PANEL</span></a>
+      <p>v0.1.0 · by 7Vx MOEZ</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="https://github.com/7VxMoez/7vx-Panel" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://discord.gg/5W94sffEj" target="_blank" rel="noopener">Discord</a>
+      <a href="https://www.youtube.com/@TDMxRUSH" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.tiktok.com/@7vxfps" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+    <p class="legal">7vx Panel is an independent, unofficial tool. It is not affiliated with or endorsed by Tencent, KRAFTON, PUBG Mobile or GameLoop. All trademarks belong to their owners. Animated social icons by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a>. Fonts: Outfit and JetBrains Mono (SIL OFL 1.1).</p>
+  </div>
+</footer>
+
+<script src="assets/demo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
